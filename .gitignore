@@ -26,3 +26,28 @@ dist/
 
 # Firebase secret keys
 backend/app/config/*.json
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/app/config/*.json
+*.log
+
+# Flutter / Frontend
+frontend/build/
+frontend/.dart_tool/
+frontend/.packages
+frontend/ios/
+frontend/android/
+frontend/linux/
+frontend/macos/
+frontend/windows/
+frontend/web/
+frontend/pubspec.lock
+
+# General
+node_modules/
+__pycache__/
+*.pyc
+.env
+.DS_Store
