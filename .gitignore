@@ -1,0 +1,28 @@
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Database files
+*.sqlite3
+*.db
+
+# System files
+.DS_Store
+
+# Node/Flutter
+node_modules/
+build/
+dist/
+
+# Firebase secret keys
+backend/app/config/*.json
